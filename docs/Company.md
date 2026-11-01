@@ -8,8 +8,8 @@
 | **created** | **Time** | Creation date. It is set automatically. | [optional][readonly] |
 | **version** | **Integer** | Row version, for optimistic concurrency. It is set automatically. | [optional][readonly] |
 | **user_id** | **Integer** | User id. It is set automatically based on the authenticated user. | [optional][readonly] |
-| **vat** | **String** | Vat number. Must include the country code. |  |
-| **fiscal_code** | **String** | Fiscal code. In most cases it&#39;s the same as the vat number. |  |
+| **vat** | **String** | Vat number. Must include the country code. Required when fiscal_code is missing; omit it for entities that only have a fiscal code, such as non-profit organizations. | [optional] |
+| **fiscal_code** | **String** | Fiscal code. In most cases it&#39;s the same as the vat number. When missing, it is derived from the vat number. | [optional] |
 | **name** | **String** | Name |  |
 
 ## Example
